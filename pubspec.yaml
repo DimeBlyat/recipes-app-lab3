@@ -1,0 +1,36 @@
+name: recipes_app
+description: "Лабораториска вежба 3 – рецепти со TheMealDB, омилени рецепти и Firebase нотификации."
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # API и линкови (вежба 2)
+  http: ^1.2.2
+  url_launcher: ^6.3.0
+
+  # Омилени рецепти и поставки за потсетник (локално зачувување)
+  shared_preferences: ^2.5.3
+
+  # Firebase
+  firebase_core: ^5.1.0
+  firebase_messaging: ^17.0.1
+
+  # Локални (закажани) нотификации
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.0
+  flutter_timezone: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
